@@ -540,7 +540,7 @@ const Portfolio = () => {
                 <div className="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center text-white">
                   <i className="fa-solid fa-location-dot"></i>
                 </div>
-                <p className="text-gray-700">Chomkadoung, Street3, 79A, Phnom Penh</p>
+                <p className="text-gray-700">Chomkadoung, Street3, 79A</p>
               </div>
             </div>
 
